@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aarjan Shrestha - Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #222;
+        }
+        header {
+            background: #1a1a1a;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            transition: 0.3s ease;
+        }
+        header:hover {
+            background: #333;
+            
+        }
+        header h1 {
+            font-size: 40px;
+        }
+        header p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background: #000;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+        nav a:hover {
+            color: #C0C0C0;
+            transform: scale(1.1);
+        }
+        .section {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            animation: fadeIn 0.6s ease;
+             transition: 0.3s ease;
+        }
+            .section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px);} 
+            to { opacity: 1; transform: translateY(0);} 
+        }
+        h2 {
+            border-left: 5px solid #1a1a1a;
+            padding-left: 10px;
+        }
+        .skills span {
+            display: inline-block;
+            background: #1a1a1a;
+            color: white;
+            padding: 8px 15px;
+            margin: 5px;
+            border-radius: 20px;
+            font-size: 14px;
+            transition: 0.2s;
+        }
+        .skills span:hover {
+            background:#00ff55;
+            color: #000;
+        }
+        .contact a {
+            color: #1a1a1a;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1a1a1a;
+            color: white;
+            margin-top: 40px;
+        }
+
+        /* IMAGE RESIZE (Desktop) */
+        .profile-pic {
+            width: 400px;
+            height: 400px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 3px solid #00eaff;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media(max-width: 600px) {
+            header h1 { font-size: 28px; }
+            header p { font-size: 15px; }
+            .section { margin: 20px; }
+
+            /* image smaller on mobile */
+            .profile-pic {
+                width: 267px;
+                height: 267px;
+            }
+        }
+         
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <header>
+        <img src="profile.jpg" alt="Aarjan Shrestha" class="profile-pic">
+        <h1>Hi I am Aarjan Shrestha</h1>
+        <p>Grade 11 Computer Science Student | Aspiring Programmer | Music Enthusiast</p>
+    </header>
+
+    <div class="section" id="about">
+        <h2>About Me</h2>
+        <p>Hello! I'm Aarjan Shrestha, a Grade 11 Computer Science student. I love singing, playing guitar, and exploring programming. I have learned the basics of Python and C programming, I started singing since i was born, and started learning guitar since I was 6 years old. I’m excited to grow my knowledge.I will be happy to take any suggestions. </p>
+    </div>
+
+    <div class="section" id="skills">
+        <h2>Skills</h2>
+        <div class="skills">
+            <span>Python (Basics)</span>
+            <span>C Programming (Basics)</span>
+            <span>Guitar Playing</span>
+            <span>Singing</span>
+        </div>
+    </div>
+
+    <div class="section" id="projects">
+        <h2>Projects</h2>
+        <p>Currently learning basics of programming languages</p>
+    </div>
+
+    <div class="section contact" id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:aarjan.shrestha@sifal.deerwalk.edu.np">aarjan.shrestha@sifal.deerwalk.edu.np</a><br>
+        Phone: +977 9767224521 <br>
+        Instagram: @aarjanrjan</p>
+    </div>
+
+</body>
+</html>
